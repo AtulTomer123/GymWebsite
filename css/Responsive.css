@@ -1,0 +1,635 @@
+@media(max-width:1300px) {
+    #text {
+        bottom: 140px;
+    }
+
+    .text1 {
+        font-size: 30px;
+    }
+
+    .text2 {
+        font-size: 70px;
+        font-weight: 800;
+    }
+
+    .programs {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .box {
+        flex: auto;
+    }
+
+    .box1 {
+
+        width: 330px;
+    }
+
+    .box2 {
+
+        width: 330px;
+    }
+
+    .box3 {
+
+        width: 330px;
+    }
+
+    .box4 {
+
+        width: 330px;
+    }
+
+    .pro1 {
+        width: 670px;
+        margin-left: 0;
+        margin-top: 10px;
+        height: 500px;
+    }
+
+    .fa {
+        margin-top: 230px;
+        font-size: 65px;
+    }
+
+    .journey {
+        margin-top: auto;
+        margin-top: 40px;
+    }
+
+    .myp3 {
+        font-size: 35px;
+        padding-top: 100px;
+    }
+
+    .myp4 {
+        font-size: 20px;
+    }
+
+    .schedule {
+        flex-direction: column;
+    }
+
+    .schedule1 {
+        width: 100%;
+    }
+
+    .schedule2 {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .schedule-btn {
+        text-align: start;
+    }
+    .author {
+        flex-wrap: wrap;
+    }
+    .our-trainer{
+        flex-direction: column;
+    }
+    .our-trainer3{
+        text-align: start;
+    }
+    .training-session{
+        padding-left: 10px;
+    }
+    .new{
+        flex-wrap: wrap;
+    }
+    .form{
+        flex-direction: column;
+    }
+    .form1{
+        width: 100%;
+    }
+    .form2 {
+        width: 100%;
+        height: auto;
+    }
+    .footer{
+        flex-direction: column;
+        height: auto;
+    }
+    .footer1{
+        width: 100%;
+    }
+    .footer2{
+        width: 100%;
+    }
+    .footer1>p{
+        color: #6e6e6e;
+        padding-left: 20px;
+        padding-top: 10px;
+        padding-right: 20px;
+    }
+    .footer2>p{
+        color: #6e6e6e;
+        padding-left: 20px;
+        padding-top: 10px;
+        padding-right: 20px;
+    }
+    .box{
+        width: 100%;
+    }
+    .about-us{
+        flex-direction: column;
+    }
+    .about-us1{  
+        width: 100%;
+    }
+    .us{
+        width: 100%;
+    }
+    .gymer{
+        flex-wrap: wrap;
+    }
+    .gymer1{
+        height: auto;
+        width: 100%;
+    }
+    .gymer2{
+        height: auto;
+        width: 100%;
+    }
+    .gymer3{
+        height: auto;
+        width: 100%;
+    }
+    .gymer4{
+        height: auto;
+        width: 100%;
+    }
+    .item {
+        flex-direction: column;
+    }
+    .choose-us{
+        height: auto;
+    }
+    .btns{
+        flex-wrap: wrap;
+    }
+    .mysec{
+        flex-direction: column;
+    }
+    .mysec1{
+        flex-direction: column;
+    }
+    .btns{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .btns1{
+        font-size: 16px;
+    }
+    .btns2{
+        margin-left: 20px;
+        font-size: 16px;
+    }
+    .btns3{
+        margin-left: 20px;
+        font-size: 16px;
+    }
+    .btns4{
+        margin-left: 20px;
+        font-size: 16px;
+    }
+    .btns5{
+        margin-left: 20px;
+        font-size: 16px;
+    }
+    .blog{
+        flex-direction: column;
+    }
+    .mysp10{
+        padding-left: 200px;
+      }
+      .blog-p2{
+          font-size: 16px;
+          padding-top: 10px;
+      }
+}
+
+@media(max-width:965px) {
+    #text {
+        bottom: 80px;
+    }
+
+    .text1 {
+        font-size: 17px;
+    }
+
+    .text2 {
+        font-size: 48px;
+        font-weight: 800;
+    }
+
+    .jsp1 {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .mybtn {
+        height: 40px;
+        width: 150px;
+        margin-top: 20px;
+    }
+
+    .programs {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .box {
+        flex: auto;
+    }
+
+    .box1 {
+
+        width: 300px;
+    }
+
+    .box2 {
+
+        width: 300px;
+    }
+
+    .box3 {
+
+        width: 300px;
+    }
+
+    .box4 {
+
+        width: 300px;
+    }
+
+    .pro1 {
+        width: 610px;
+        margin-left: 0;
+        margin-top: 10px;
+        height: 500px;
+    }
+
+    .fa {
+        margin-top: 210px;
+        font-size: 65px;
+    }
+
+    .journey {
+        margin-top: auto;
+        margin-top: 40px;
+    }
+}
+
+@media(max-width:750px) {
+    #text {
+        bottom: 50px;
+    }
+
+    .text1 {
+        font-size: 12px;
+    }
+
+    .text2 {
+        font-size: 38px;
+        font-weight: 700;
+    }
+
+    .jsp1{
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .mybtn {
+        height: 35px;
+        width: 150px;
+        margin-top: 12px;
+    }
+
+    .programs {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .box {
+        flex: auto;
+    }
+
+    .box1 {
+
+        width: 220px;
+    }
+
+    .box2 {
+
+        width: 220px;
+    }
+
+    .box3 {
+
+        width: 220px;
+    }
+
+    .box4 {
+
+        width: 220px;
+    }
+
+    .pro1 {
+        width: 454px;
+        margin-left: 0;
+        margin-top: 10px;
+        height: 500px;
+    }
+
+    .fa {
+        margin-top: 210px;
+        font-size: 55px;
+    }
+
+    .journey {
+        margin-top: auto;
+    }
+
+    .myp3 {
+        font-size: 25px;
+        padding-top: 70px;
+    }
+
+    .myp4 {
+        font-size: 15px;
+    }
+    .mysp10{
+        padding-left: 140px;
+      }
+      .blog-p2{
+          font-size: 12px;
+          padding-top: 10px;
+      }
+}
+
+@media(max-width:490px) {
+    #text {
+        position: absolute;
+        bottom: 15px;
+    }
+
+    .text1 {
+        font-size: 7px;
+    }
+
+    .text2 {
+        font-size: 25px;
+        font-weight: 500;
+    }
+
+    .jsp1 {
+        font-size: 10px;
+        font-weight: bold;
+    }
+
+    .mybtn {
+        height: 30px;
+        width: 120px;
+    }
+
+    .programs {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .box {
+        flex: auto;
+    }
+
+    .box1 {
+
+        width: 120px;
+        padding-left: 10px;
+    }
+
+    .box2 {
+
+        width: 120px;
+        padding-left: 10px;
+    }
+
+    .box3 {
+
+        width: 120px;
+        padding-left: 10px;
+    }
+
+    .box4 {
+
+        width: 120px;
+        padding-left: 10px;
+    }
+
+    .pro1 {
+        width: 254px;
+        margin-left: 0;
+        margin-top: 10px;
+        height: 500px;
+    }
+
+    .fa {
+        margin-top: 210px;
+        font-size: 65px;
+    }
+
+    .myh1 {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .myb2 {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .myb3 {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .myb4 {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .myp1 {
+        font-size: 8px;
+    }
+
+    .mybp1 {
+        font-size: 8px;
+    }
+
+    .mybp2 {
+        font-size: 8px;
+    }
+
+    .mybp3 {
+        font-size: 8px;
+    }
+
+    .myp2 {
+        font-size: 10px;
+    }
+
+    .mybp4 {
+        font-size: 10px;
+    }
+
+    .mybp5 {
+        font-size: 10px;
+    }
+
+    .mybp6 {
+        font-size: 10px;
+    }
+
+    .mybtn1 {
+        width: 70px;
+        border: none;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .mbtn {
+        width: 70px;
+        border: none;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .mbtn1 {
+        width: 70px;
+        border: none;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .mbtn2 {
+        width: 70px;
+        border: none;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .journey {
+        margin-top: auto;
+    }
+
+    .myp3 {
+        font-size: 15px;
+        padding-top: 100px;
+    }
+
+    .myp4 {
+        font-size: 10px;
+    }
+    .btns{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .btns1{
+        font-size: 10px;
+    }
+    .btns2{
+        margin-left: 15px;
+        font-size: 10px;
+    }
+    .btns3{
+        margin-left: 15px;
+        font-size: 10px;
+    }
+    .btns4{
+        margin-left: 15px;
+        font-size: 10px;
+    }
+    .btns5{
+        margin-left: 15px;
+        font-size: 10px;
+    }
+    .mysp10{
+        padding-left: 100px;
+      }
+      .blog-p2{
+          font-size: 8px;
+      }
+}
+
+
+
+ /* i used chat gpt of making a contact form  */
+
+ @media (max-width: 768px) {
+  .gym-contact-wrapper .contact-box {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .gym-contact-wrapper .contact-form input,
+  .gym-contact-wrapper .contact-form textarea {
+    font-size: 14px;
+  }
+
+  .gym-contact-wrapper .contact-form button {
+    font-size: 14px;
+  }
+
+  .gym-contact-wrapper .contact-info h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gym-contact-wrapper .contact-info li {
+    font-size: 14px;
+  }
+
+  .gym-contact-wrapper .contact-form input,
+  .gym-contact-wrapper .contact-form textarea {
+    padding: 10px;
+  }
+
+  .gym-contact-wrapper .contact-form button {
+    padding: 10px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
